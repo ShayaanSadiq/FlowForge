@@ -20,7 +20,7 @@ services:
     environment:
       SPRING_DATA_MONGODB_URI: mongodb://mongo:27017/flowforge
       SPRING_DATA_MONGODB_DATABASE: flowforge
-      FLOWFORGE_JWT_SECRET: flowforge-dev-secret-key-change-in-production-min-32-chars
+      FLOWFORGE_JWT_SECRET: SECRET_KEY
     depends_on:
       mongo:
         condition: service_healthy
