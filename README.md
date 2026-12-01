@@ -82,16 +82,12 @@ All endpoints except register and login need an `Authorization: Bearer <token>` 
 
 Run `mvn verify` in `backend/` for the JUnit tests and `npm test` in `frontend/` for the Vitest tests. GitHub Actions runs both on every push and pull request to `main`.
 
-## Deployment
-
-The project is set up to deploy the API and worker as separate containers on AWS ECS Fargate, the dashboard on Vercel, and the database on MongoDB Atlas. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for setup steps.
-
 ## Tech stack
 
 - **Backend:** Java 21, Spring Boot 3.3, Spring Security, Spring Data MongoDB
 - **Frontend:** React 18, Vite, Material UI
 - **Database:** MongoDB 7
-- **DevOps:** Docker, GitHub Actions, AWS ECS, Vercel
+- **DevOps:** Docker, GitHub Actions, AWS ECS
 
 ## License
 
